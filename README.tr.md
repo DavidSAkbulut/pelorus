@@ -9,22 +9,22 @@
 </p>
 
 <p align="center">
-  <a href="https://smyrna-pergamum.github.io/pelorus/"><b>▶ Çevrim içi deneyin</b></a> ·
+  <a href="https://davidsakbulut.github.io/pelorus/"><b>▶ Çevrim içi deneyin</b></a> ·
   <a href="README.md">🇬🇧 English</a> ·
   <a href="docs/tr/architecture/DESIGN.md">Tasarım</a> ·
   <a href="docs/tr/process/ROADMAP.md">Yol haritası</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/pelorus/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/smyrna-pergamum/pelorus/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://github.com/smyrna-pergamum/pelorus/actions/workflows/pages.yml"><img alt="Demo" src="https://github.com/smyrna-pergamum/pelorus/actions/workflows/pages.yml/badge.svg"></a>
+  <a href="https://github.com/DavidSAkbulut/pelorus/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/DavidSAkbulut/pelorus/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/DavidSAkbulut/pelorus/actions/workflows/pages.yml"><img alt="Demo" src="https://github.com/DavidSAkbulut/pelorus/actions/workflows/pages.yml/badge.svg"></a>
 </p>
 
 ---
 
 ## ▶ Çevrim içi deneyin
 
-**<https://smyrna-pergamum.github.io/pelorus/>** — analist web uygulamasının tamamı, sentetik bir olay üzerinde
+**<https://davidsakbulut.github.io/pelorus/>** — analist web uygulamasının tamamı, sentetik bir olay üzerinde
 (vaka *PEL-2026-0142*: kodlanmış PowerShell → LSASS erişimi → C2 beacon) tamamen tarayıcınızda çalışır.
 Kayıt yok, arka uç yok, hiçbir veri tarayıcınızdan çıkmaz; sayfa yenilenince veriler sıfırlanır.
 

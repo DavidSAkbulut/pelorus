@@ -130,7 +130,7 @@ export function SettingsMenu({ me, demo, stylePref, onStylePref, density, onDens
             <a className="settings-link" href={routeHref({ kind: 'modules' })} onClick={() => setOpen(false)}>
               <Icon name="module" size={15} /> {l('Modules & License', 'Modüller ve Lisans')}
             </a>
-            <a className="settings-link" href="https://github.com/smyrna-pergamum/pelorus" target="_blank" rel="noreferrer noopener">
+            <a className="settings-link" href="https://github.com/DavidSAkbulut/pelorus" target="_blank" rel="noreferrer noopener">
               <Icon name="link" size={15} /> {l('Documentation (GitHub)', 'Dokümantasyon (GitHub)')}
             </a>
             <small className="muted mono">PELORUS {APP_VERSION}{demo ? ' · demo' : ''}</small>

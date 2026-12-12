@@ -13,7 +13,7 @@ members = [
 
 [workspace.package]
 publish = false
-repository = "https://github.com/smyrna-pergamum/pelorus"
+repository = "https://github.com/DavidSAkbulut/pelorus"
 rust-version = "1.88"
 edition = "2024"
 version = "0.1.0-dev"

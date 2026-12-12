@@ -9,22 +9,22 @@
 </p>
 
 <p align="center">
-  <a href="https://smyrna-pergamum.github.io/pelorus/"><b>▶ Try it online</b></a> ·
+  <a href="https://davidsakbulut.github.io/pelorus/"><b>▶ Try it online</b></a> ·
   <a href="README.tr.md">🇹🇷 Türkçe</a> ·
   <a href="docs/en/architecture/DESIGN.md">Design</a> ·
   <a href="docs/en/process/ROADMAP.md">Roadmap</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/pelorus/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/smyrna-pergamum/pelorus/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://github.com/smyrna-pergamum/pelorus/actions/workflows/pages.yml"><img alt="Demo" src="https://github.com/smyrna-pergamum/pelorus/actions/workflows/pages.yml/badge.svg"></a>
+  <a href="https://github.com/DavidSAkbulut/pelorus/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/DavidSAkbulut/pelorus/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/DavidSAkbulut/pelorus/actions/workflows/pages.yml"><img alt="Demo" src="https://github.com/DavidSAkbulut/pelorus/actions/workflows/pages.yml/badge.svg"></a>
 </p>
 
 ---
 
 ## ▶ Try it online
 
-**<https://smyrna-pergamum.github.io/pelorus/>** — the full analyst web application running entirely in
+**<https://davidsakbulut.github.io/pelorus/>** — the full analyst web application running entirely in
 your browser on a synthetic incident (case *PEL-2026-0142*: encoded PowerShell → LSASS access → C2 beacon).
 No sign-up, no backend, nothing leaves your browser; data resets on reload.
 
@@ -69,9 +69,9 @@ PELORUS connects three existing free tools from the same author as modules. Each
 
 | Module | What it adds | Repository | Licence | Status |
 |---|---|---|---|---|
-| **LANORA** | network inventory: devices, open ports, risks explained in plain language | [smyrna-pergamum/Lanora](https://github.com/smyrna-pergamum/Lanora) | GPL | ⬜ adapter on roadmap |
-| **OSINT-Book** | source-first public research on domains, IPs, organisations, packages and hashes, every finding with source link | [smyrna-pergamum/osint-book](https://github.com/smyrna-pergamum/osint-book) | GPL | ⬜ adapter on roadmap |
-| **DarkWatch AI** | dark-web, breach and ransomware-leak monitoring with a local AI analyst and STIX/MISP export | [smyrna-pergamum/darkwatch-ai](https://github.com/smyrna-pergamum/darkwatch-ai) | MIT | ⬜ adapter on roadmap |
+| **LANORA** | network inventory: devices, open ports, risks explained in plain language | [DavidSAkbulut/Lanora](https://github.com/DavidSAkbulut/Lanora) | GPL | ⬜ adapter on roadmap |
+| **OSINT-Book** | source-first public research on domains, IPs, organisations, packages and hashes, every finding with source link | [DavidSAkbulut/osint-book](https://github.com/DavidSAkbulut/osint-book) | GPL | ⬜ adapter on roadmap |
+| **DarkWatch AI** | dark-web, breach and ransomware-leak monitoring with a local AI analyst and STIX/MISP export | [DavidSAkbulut/darkwatch-ai](https://github.com/DavidSAkbulut/darkwatch-ai) | MIT | ⬜ adapter on roadmap |
 
 The AI investigation agent reaches case data and modules only through read-only MCP tools, cites the evidence for every statement and proposes actions that a human must approve.
 

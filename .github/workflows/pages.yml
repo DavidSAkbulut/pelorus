@@ -1,7 +1,7 @@
 name: Demo (GitHub Pages)
 
 # Publishes the in-browser demo build (synthetic data, no backend) to
-# https://smyrna-pergamum.github.io/pelorus/  — "Try it online".
+# https://davidsakbulut.github.io/pelorus/  — "Try it online".
 on:
   push:
     branches: [main]
